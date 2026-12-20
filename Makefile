@@ -447,6 +447,11 @@ IMAGES_SD=\
 	pippidonfail.png \
 	pippidonidle.png \
 	pippidonkiai.png \
+	ranking-accuracy.png \
+	ranking-graph.png \
+	ranking-panel.png \
+	ranking-perfect.png \
+	ranking-maxcombo.png \
 	reversearrow.png \
 	scorebar-bg.png \
 	scorebar-colour.png \
@@ -536,11 +541,12 @@ ANIMATIONS=\
 	taiko-hit300k@2x
 
 RESOURCES=\
+	LICENSE \
 	skin.ini \
 	skininfo.json \
 	MainHUDComponents.json \
 	Playfield.json \
-	LICENSE
+	Results.json
 
 .PHONY: all
 all:

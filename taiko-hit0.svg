@@ -4,82 +4,82 @@
 <svg
    width="128"
    height="128"
-   viewBox="0 0 128 128.00001"
+   viewBox="0 0 64 64"
    version="1.1"
    id="svg1"
-   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
    sodipodi:docname="taiko-hit0.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
   <sodipodi:namedview
      id="namedview1"
-     pagecolor="#505050"
-     bordercolor="#eeeeee"
-     borderopacity="1"
-     inkscape:showpageshadow="0"
-     inkscape:pageopacity="0"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#505050"
+     inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
-     inkscape:zoom="1"
-     inkscape:cx="52"
-     inkscape:cy="102"
-     inkscape:window-width="1394"
-     inkscape:window-height="1000"
-     inkscape:window-x="414"
+     inkscape:zoom="4"
+     inkscape:cx="34.375"
+     inkscape:cy="62.625"
+     inkscape:window-width="1350"
+     inkscape:window-height="1032"
+     inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="0"
-     inkscape:current-layer="layer1">
-    <sodipodi:guide
-       position="64.000002,40.000002"
-       orientation="0,1"
-       id="guide3"
-       inkscape:locked="false"
-       inkscape:label=""
-       inkscape:color="rgb(0,134,229)" />
-    <sodipodi:guide
-       position="64.000002,0"
-       orientation="-1,0"
-       id="guide4"
-       inkscape:locked="false"
-       inkscape:label=""
-       inkscape:color="rgb(0,134,229)" />
-  </sodipodi:namedview>
+     inkscape:current-layer="layer1" />
   <defs
      id="defs1">
-    <inkscape:path-effect
-       effect="copy_rotate"
-       starting_point="228,384"
-       origin="128,384"
-       id="path-effect9"
-       is_visible="true"
-       lpeversion="1.2"
-       lpesatellites=""
-       method="normal"
-       num_copies="24"
-       starting_angle="0"
-       rotation_angle="15"
-       gap="-0.01"
-       copies_to_360="true"
-       mirror_copies="false"
-       split_items="false"
-       link_styles="false" />
+    <linearGradient
+       id="linearGradient76"
+       inkscape:label="Great">
+      <stop
+         style="stop-color:#ffb0ca;stop-opacity:1;"
+         offset="0"
+         id="stop2" />
+      <stop
+         style="stop-color:#c24e7e;stop-opacity:1;"
+         offset="1"
+         id="stop3" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient84"
+       id="linearGradient85"
+       x1="864"
+       y1="524"
+       x2="864"
+       y2="564"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-832.00008,-512.00008)" />
+    <linearGradient
+       id="linearGradient84"
+       inkscape:collect="always"
+       inkscape:label="Miss">
+      <stop
+         style="stop-color:#296cff;stop-opacity:1;"
+         offset="0"
+         id="stop84" />
+      <stop
+         style="stop-color:#002a77;stop-opacity:1;"
+         offset="1"
+         id="stop85" />
+    </linearGradient>
   </defs>
   <g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1">
-    <text
-       xml:space="preserve"
-       style="font-size:56px;font-family:'Potta One';-inkscape-font-specification:'Potta One';text-align:center;letter-spacing:0px;text-anchor:middle;fill:#006ff9;fill-opacity:1;stroke:#000000;stroke-width:8;stroke-linejoin:round;paint-order:stroke fill markers"
-       x="64"
-       y="86"
-       id="text1"><tspan
-         sodipodi:role="line"
-         id="tspan1"
-         x="64"
-         y="86">不可</tspan></text>
+    <path
+       style="fill:url(#linearGradient85);stroke:#000000;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       d="m 11.999917,17.999917 6,-6 14,14 14,-14 6,6 -14,14 14,14 -6,6 -14,-14 -14,14 -6,-6 14,-14 z"
+       id="path61-5"
+       sodipodi:nodetypes="ccccccccccccc"
+       inkscape:label="Miss" />
   </g>
 </svg>
