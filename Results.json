@@ -3,29 +3,10 @@
   "DrawableInfo": {
     "global": [
       {
-        "Type": "osu.Game.Screens.RankingV2.Argon.ArgonResultsFooter, osu.Game, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Type": "osu.Game.Screens.RankingV2.Legacy.LegacyRankingPanel, osu.Game, Version=2026.1219.1.0, Culture=neutral, PublicKeyToken=null",
         "Position": {
           "x": 0.0,
-          "y": 0.0
-        },
-        "Rotation": 0.0,
-        "Scale": {
-          "x": 1.0,
-          "y": 1.0
-        },
-        "Width": 1.0,
-        "Height": 75.0,
-        "Anchor": 20,
-        "Origin": 20,
-        "UsesFixedAnchor": true,
-        "Settings": {},
-        "Children": []
-      },
-      {
-        "Type": "osu.Game.Screens.RankingV2.Legacy.LegacyRankingPanel, osu.Game, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
-        "Position": {
-          "x": 0.0,
-          "y": 32.0
+          "y": 16.0
         },
         "Rotation": 0.0,
         "Scale": {
@@ -43,18 +24,18 @@
         "Children": []
       },
       {
-        "Type": "osu.Game.Screens.RankingV2.Legacy.LegacyRankingGrade, osu.Game, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Type": "osu.Game.Screens.RankingV2.Legacy.LegacyRankingGrade, osu.Game, Version=2026.1219.1.0, Culture=neutral, PublicKeyToken=null",
         "Position": {
           "x": 320.0,
-          "y": 249.6
+          "y": 233.6
         },
         "Rotation": 0.0,
         "Scale": {
           "x": 1.0,
           "y": 1.0
         },
-        "Width": 369.0,
-        "Height": 422.0,
+        "Width": 336.0,
+        "Height": 336.0,
         "Anchor": 17,
         "Origin": 18,
         "UsesFixedAnchor": true,
@@ -64,10 +45,10 @@
         "Children": []
       },
       {
-        "Type": "osu.Game.Screens.RankingV2.Legacy.LegacyRankingPerfectIndicator, osu.Game, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Type": "osu.Game.Screens.RankingV2.Legacy.LegacyRankingPerfectIndicator, osu.Game, Version=2026.1219.1.0, Culture=neutral, PublicKeyToken=null",
         "Position": {
           "x": -370.0,
-          "y": 460.0
+          "y": 444.0
         },
         "Rotation": 20.0,
         "Scale": {
@@ -85,10 +66,10 @@
         "Children": []
       },
       {
-        "Type": "osu.Game.Screens.Play.HUD.SkinnableModDisplay, osu.Game, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Type": "osu.Game.Screens.Play.HUD.SkinnableModDisplay, osu.Game, Version=2026.1219.1.0, Culture=neutral, PublicKeyToken=null",
         "Position": {
           "x": 482.0,
-          "y": 558.0
+          "y": 465.0
         },
         "Rotation": 0.0,
         "Scale": {
@@ -108,60 +89,10 @@
         "Children": []
       },
       {
-        "Type": "osu.Game.Skinning.Components.BeatmapAttributeText, osu.Game, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Type": "osu.Game.Skinning.Components.BeatmapAttributeText, osu.Game, Version=2026.1219.1.0, Culture=neutral, PublicKeyToken=null",
         "Position": {
           "x": 482.0,
-          "y": 583.0
-        },
-        "Rotation": 0.0,
-        "Scale": {
-          "x": 0.625,
-          "y": 0.625
-        },
-        "Width": null,
-        "Height": null,
-        "Anchor": 17,
-        "Origin": 36,
-        "UsesFixedAnchor": true,
-        "Settings": {
-          "attribute": 4,
-          "template": "{Artist}",
-          "font": 1,
-          "text_weight": 400,
-          "text_colour": "#222222"
-        },
-        "Children": []
-      },
-      {
-        "Type": "osu.Game.Skinning.Components.BeatmapAttributeText, osu.Game, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
-        "Position": {
-          "x": 482.0,
-          "y": 608.0
-        },
-        "Rotation": 0.0,
-        "Scale": {
-          "x": 0.625,
-          "y": 0.625
-        },
-        "Width": null,
-        "Height": null,
-        "Anchor": 17,
-        "Origin": 36,
-        "UsesFixedAnchor": true,
-        "Settings": {
-          "attribute": 4,
-          "template": "{Title}",
-          "font": 2,
-          "text_weight": 700,
-          "text_colour": "#222222"
-        },
-        "Children": []
-      },
-      {
-        "Type": "osu.Game.Skinning.Components.BeatmapAttributeText, osu.Game, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
-        "Position": {
-          "x": 482.0,
-          "y": 643.0
+          "y": 490.0
         },
         "Rotation": 0.0,
         "Scale": {
@@ -183,10 +114,10 @@
         "Children": []
       },
       {
-        "Type": "osu.Game.Skinning.Components.BeatmapAttributeText, osu.Game, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Type": "osu.Game.Skinning.Components.BeatmapAttributeText, osu.Game, Version=2026.1219.1.0, Culture=neutral, PublicKeyToken=null",
         "Position": {
           "x": 482.0,
-          "y": 668.0
+          "y": 515.0
         },
         "Rotation": 0.0,
         "Scale": {
@@ -208,36 +139,65 @@
         "Children": []
       },
       {
-        "Type": "osu.Game.Screens.Play.HUD.PlayerAvatar, osu.Game, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Type": "osu.Game.Skinning.Components.BeatmapAttributeText, osu.Game, Version=2026.1219.1.0, Culture=neutral, PublicKeyToken=null",
         "Position": {
-          "x": -482.0,
-          "y": 668.0
+          "x": 482.0,
+          "y": 550.0
         },
         "Rotation": 0.0,
         "Scale": {
-          "x": 1.0,
-          "y": 1.0
+          "x": 0.625,
+          "y": 0.625
         },
-        "Width": 80.0,
-        "Height": 80.0,
+        "Width": null,
+        "Height": null,
         "Anchor": 17,
-        "Origin": 12,
+        "Origin": 36,
         "UsesFixedAnchor": true,
         "Settings": {
-          "corner_radius": 0.25
+          "attribute": 4,
+          "template": "{Artist}",
+          "font": 1,
+          "text_weight": 400,
+          "text_colour": "#222222"
         },
         "Children": []
       },
       {
-        "Type": "osu.Game.Skinning.Components.ScoreAttributeText, osu.Game, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Type": "osu.Game.Skinning.Components.BeatmapAttributeText, osu.Game, Version=2026.1219.1.0, Culture=neutral, PublicKeyToken=null",
         "Position": {
-          "x": -382.0,
-          "y": 630.0
+          "x": 482.0,
+          "y": 575.0
         },
         "Rotation": 0.0,
         "Scale": {
-          "x": 1.0,
-          "y": 1.0
+          "x": 0.625,
+          "y": 0.625
+        },
+        "Width": null,
+        "Height": null,
+        "Anchor": 17,
+        "Origin": 36,
+        "UsesFixedAnchor": true,
+        "Settings": {
+          "attribute": 4,
+          "template": "{Title}",
+          "font": 2,
+          "text_weight": 700,
+          "text_colour": "#222222"
+        },
+        "Children": []
+      },
+      {
+        "Type": "osu.Game.Skinning.Components.ScoreAttributeText, osu.Game, Version=2026.1219.1.0, Culture=neutral, PublicKeyToken=null",
+        "Position": {
+          "x": -482.0,
+          "y": 625.0
+        },
+        "Rotation": 0.0,
+        "Scale": {
+          "x": 0.75,
+          "y": 0.75
         },
         "Width": null,
         "Height": null,
@@ -254,10 +214,10 @@
         "Children": []
       },
       {
-        "Type": "osu.Game.Skinning.Components.ScoreAttributeText, osu.Game, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "Type": "osu.Game.Skinning.Components.ScoreAttributeText, osu.Game, Version=2026.1219.1.0, Culture=neutral, PublicKeyToken=null",
         "Position": {
-          "x": -382.0,
-          "y": 660.0
+          "x": -482.0,
+          "y": 650.0
         },
         "Rotation": 0.0,
         "Scale": {
@@ -276,6 +236,63 @@
           "text_weight": 400,
           "text_colour": "#222222"
         },
+        "Children": []
+      },
+      {
+        "Type": "osu.Game.Screens.RankingV2.Legacy.LegacyRankingRetryButton, osu.Game, Version=2026.1219.1.0, Culture=neutral, PublicKeyToken=null",
+        "Position": {
+          "x": 136.0,
+          "y": 664.0
+        },
+        "Rotation": 0.0,
+        "Scale": {
+          "x": 0.75,
+          "y": 0.75
+        },
+        "Width": null,
+        "Height": null,
+        "Anchor": 17,
+        "Origin": 36,
+        "UsesFixedAnchor": true,
+        "Settings": {},
+        "Children": []
+      },
+      {
+        "Type": "osu.Game.Screens.RankingV2.Legacy.LegacyRankingWatchReplayButton, osu.Game, Version=2026.1219.1.0, Culture=neutral, PublicKeyToken=null",
+        "Position": {
+          "x": 496.0,
+          "y": 664.0
+        },
+        "Rotation": 0.0,
+        "Scale": {
+          "x": 0.75,
+          "y": 0.75
+        },
+        "Width": null,
+        "Height": null,
+        "Anchor": 17,
+        "Origin": 36,
+        "UsesFixedAnchor": true,
+        "Settings": {},
+        "Children": []
+      },
+      {
+        "Type": "osu.Game.Screens.RankingV2.Legacy.LegacyOnlineRankingButton, osu.Game, Version=2026.1219.1.0, Culture=neutral, PublicKeyToken=null",
+        "Position": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "Rotation": 0.0,
+        "Scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "Width": null,
+        "Height": null,
+        "Anchor": 20,
+        "Origin": 20,
+        "UsesFixedAnchor": true,
+        "Settings": {},
         "Children": []
       }
     ]

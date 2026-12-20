@@ -443,6 +443,10 @@ IMAGES_SD=\
 	mania-tailS-mid.png \
 	mania-tailU-mid.png \
 	mania-warningarrow.png \
+	pause-back.png \
+	pause-continue.png \
+	pause-replay.png \
+	pause-retry.png \
 	pippidonclear.png \
 	pippidonfail.png \
 	pippidonidle.png \
