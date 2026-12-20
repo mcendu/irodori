@@ -447,6 +447,14 @@ IMAGES_SD=\
 	pippidonfail.png \
 	pippidonidle.png \
 	pippidonkiai.png \
+	ranking-A.png \
+	ranking-B.png \
+	ranking-C.png \
+	ranking-D.png \
+	ranking-S.png \
+	ranking-SH.png \
+	ranking-X.png \
+	ranking-XH.png \
 	ranking-accuracy.png \
 	ranking-graph.png \
 	ranking-panel.png \
