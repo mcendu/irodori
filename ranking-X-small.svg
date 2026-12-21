@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="34"
+   height="40"
+   viewBox="0 0 34 40"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="ranking-X-small.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="8"
+     inkscape:cx="4"
+     inkscape:cy="25.6875"
+     inkscape:window-width="2270"
+     inkscape:window-height="1224"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient1"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#ffbb00;stop-opacity:1;"
+         offset="0"
+         id="stop1" />
+      <stop
+         style="stop-color:#ffe79e;stop-opacity:1;"
+         offset="0.21381579"
+         id="stop2" />
+      <stop
+         style="stop-color:#ffcf0d;stop-opacity:1;"
+         offset="0.5"
+         id="stop3" />
+      <stop
+         style="stop-color:#d07d00;stop-opacity:1;"
+         offset="0.75"
+         id="stop5" />
+      <stop
+         style="stop-color:#ffcf06;stop-opacity:1;"
+         offset="1"
+         id="stop4" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient3"
+       id="linearGradient7"
+       x1="3.053319"
+       y1="37.231953"
+       x2="3.053319"
+       y2="2.7680485"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-2.0003187)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1"
+       id="linearGradient2"
+       gradientUnits="userSpaceOnUse"
+       x1="3.0533187"
+       y1="2.7680485"
+       x2="3.0533187"
+       y2="37.231953"
+       gradientTransform="translate(1.9996813)" />
+    <linearGradient
+       id="linearGradient3"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#ff85a1;stop-opacity:1;"
+         offset="0"
+         id="stop10" />
+      <stop
+         style="stop-color:#f2afff;stop-opacity:1;"
+         offset="0.16"
+         id="stop12" />
+      <stop
+         style="stop-color:#73bfff;stop-opacity:1;"
+         offset="0.33000001"
+         id="stop11" />
+      <stop
+         style="stop-color:#00fdeb;stop-opacity:1;"
+         offset="0.5"
+         id="stop9" />
+      <stop
+         style="stop-color:#75f000;stop-opacity:1;"
+         offset="0.67000002"
+         id="stop8" />
+      <stop
+         style="stop-color:#ffcf00;stop-opacity:1;"
+         offset="0.83999997"
+         id="stop6" />
+      <stop
+         style="stop-color:#ff85a1;stop-opacity:1;"
+         offset="1"
+         id="stop7" />
+    </linearGradient>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <text
+       xml:space="preserve"
+       style="font-size:37.3333px;line-height:1.2;font-family:'Potta One';-inkscape-font-specification:'Potta One';text-align:center;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:url(#linearGradient7);stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers"
+       x="15.037029"
+       y="34.671974"
+       id="text1"><tspan
+         sodipodi:role="line"
+         id="tspan1"
+         x="15.037029"
+         y="34.671974"
+         style="fill:url(#linearGradient7)">S</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:37.3333px;line-height:1.2;font-family:'Potta One';-inkscape-font-specification:'Potta One';text-align:center;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:url(#linearGradient2);stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers"
+       x="19.037029"
+       y="34.671974"
+       id="text2"><tspan
+         sodipodi:role="line"
+         id="tspan2"
+         x="19.037029"
+         y="34.671974"
+         style="fill:url(#linearGradient2)">S</tspan></text>
+  </g>
+</svg>

@@ -452,13 +452,21 @@ IMAGES_SD=\
 	pippidonidle.png \
 	pippidonkiai.png \
 	ranking-A.png \
+	ranking-A-small.png \
 	ranking-B.png \
+	ranking-B-small.png \
 	ranking-C.png \
+	ranking-C-small.png \
 	ranking-D.png \
+	ranking-D-small.png \
 	ranking-S.png \
+	ranking-S-small.png \
 	ranking-SH.png \
+	ranking-SH-small.png \
 	ranking-X.png \
+	ranking-X-small.png \
 	ranking-XH.png \
+	ranking-XH-small.png \
 	ranking-accuracy.png \
 	ranking-graph.png \
 	ranking-panel.png \
