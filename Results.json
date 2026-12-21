@@ -241,7 +241,7 @@
       {
         "Type": "osu.Game.Screens.RankingV2.Legacy.LegacyRankingRetryButton, osu.Game, Version=2026.1219.1.0, Culture=neutral, PublicKeyToken=null",
         "Position": {
-          "x": 136.0,
+          "x": 208.0,
           "y": 664.0
         },
         "Rotation": 0.0,
