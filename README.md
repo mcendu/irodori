@@ -14,16 +14,23 @@ The following tools are required:
 
   - GNU make
   - Inkscape (needs to be in PATH, not merely installed)
+  - Info-ZIP zip
   - Python 3
   - C11 compiler (GCC or Clang recommended)
   - SDL3 and SDL3\_image, including development files
   - glslang
+  - a working Vulkan driver
 
-On Debian, Ubuntu or other Debian derivatives:
+How to install a Vulkan driver depends on your hardware. Consult your
+distribution, your computer manufacturer and/or your GPU vendor's
+documentation for further info.
+
+For the remaining required tools, on Debian, Ubuntu or other Debian
+derivatives:
 
 ```console
 # apt-get install \
-    make inkscape python gcc libsdl3-dev libsdl3-image-dev \
+    make zip inkscape python3 gcc libsdl3-dev libsdl3-image-dev \
     glslang-tools
 ```
 
@@ -31,13 +38,14 @@ On an RPM-based Linux distribution, like RHEL, Fedora, or Rocky:
 
 ```console
 # dnf install \
-    make inkscape python3 gcc SDL3-devel SDL3_image-devel glslang
+    make zip inkscape python3 gcc SDL3-devel SDL3_image-devel glslang
 ```
 
 On Windows, the tools can be installed in [MSYS2] using Pacman:
 
 ```console
 $ pacman -S \
+    zip \
     mingw-w64-ucrt-x86_64-make \
     mingw-w64-ucrt-x86_64-inkscape \
     mingw-w64-ucrt-x86_64-python \
