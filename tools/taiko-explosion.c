@@ -161,14 +161,13 @@ static const SDL_FRect dimensionsFireworks = {0.75f, 0.00f, 0.25f, 0.25f};
 
 // Dimensions of the text textures.
 
-static const SDL_FRect textureArea300 = {0x0p-4f, 0x6p-4f, 0x1p-4f, 0x1p-4f};
-static const SDL_FRect textureArea100 = {0x1p-4f, 0x6p-4f, 0x1p-4f, 0x1p-4f};
-static const SDL_FRect textureAreaMiss = {0x2p-4f, 0x6p-4f, 0x2p-4f, 0x1p-4f};
+static const SDL_FRect textureArea300 = {0x0p-4f, 0x6p-4f, 0x2p-4f, 0x1p-4f};
+static const SDL_FRect textureArea100 = {0x2p-4f, 0x6p-4f, 0x2p-4f, 0x1p-4f};
+static const SDL_FRect textureAreaMiss = {0x4p-4f, 0x6p-4f, 0x2p-4f, 0x1p-4f};
 
 // Where the text would end up in the resulting frame.
 
-static const SDL_FRect textRectHit = {-0.25f, 0.25f, 0.5f, -0.5f};
-static const SDL_FRect textRectMiss = {-0.5f, 0.25f, 1.0f, -0.5f};
+static const SDL_FRect textRect = {-0.5f, 0.25f, 1.0f, -0.5f};
 
 // All the aspects that are different for each animation.
 
@@ -186,7 +185,7 @@ static const struct resultData {
         .explosionTextureArea = &dimensions300,
         .colorGradient = colorGradient300,
         .textTextureArea = &textureArea300,
-        .textRect = &textRectHit,
+        .textRect = &textRect,
         .explosion = true,
         .fireworks = false,
     },
@@ -195,7 +194,7 @@ static const struct resultData {
         .explosionTextureArea = &dimensions100,
         .colorGradient = colorGradient100,
         .textTextureArea = &textureArea100,
-        .textRect = &textRectHit,
+        .textRect = &textRect,
         .explosion = true,
         .fireworks = false,
     },
@@ -204,7 +203,7 @@ static const struct resultData {
         .explosionTextureArea = &dimensions300g,
         .colorGradient = colorGradient300,
         .textTextureArea = &textureArea300,
-        .textRect = &textRectHit,
+        .textRect = &textRect,
         .explosion = true,
         .fireworks = true,
     },
@@ -213,7 +212,7 @@ static const struct resultData {
         .explosionTextureArea = &dimensions300,
         .colorGradient = colorGradient100,
         .textTextureArea = &textureArea100,
-        .textRect = &textRectHit,
+        .textRect = &textRect,
         .explosion = true,
         .fireworks = false,
     },
@@ -222,7 +221,7 @@ static const struct resultData {
         .explosionTextureArea = &dimensions300,
         .colorGradient = colorGradient300,
         .textTextureArea = &textureAreaMiss,
-        .textRect = &textRectMiss,
+        .textRect = &textRect,
         .explosion = false,
         .fireworks = false,
     },

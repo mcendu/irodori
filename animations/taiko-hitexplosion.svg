@@ -7,7 +7,7 @@
    viewBox="0 0 1024 1024"
    version="1.1"
    id="svg1"
-   inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
    sodipodi:docname="taiko-hitexplosion.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
@@ -27,14 +27,14 @@
      showgrid="true"
      showguides="false"
      inkscape:zoom="1"
-     inkscape:cx="397.5"
+     inkscape:cx="397"
      inkscape:cy="309.5"
-     inkscape:window-width="2259"
-     inkscape:window-height="1218"
+     inkscape:window-width="2270"
+     inkscape:window-height="1224"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer4">
+     inkscape:current-layer="layer5">
     <inkscape:grid
        id="grid1"
        units="px"
@@ -891,32 +891,32 @@
     <text
        xml:space="preserve"
        style="font-size:48px;font-family:'Potta One';-inkscape-font-specification:'Potta One';text-align:center;letter-spacing:0px;text-anchor:middle;fill:#ff9bbe;fill-opacity:1;stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
-       x="32.000023"
+       x="64.000023"
        y="433.99997"
        id="text14410"><tspan
          sodipodi:role="line"
          id="tspan14410"
-         x="32.000023"
+         x="64.000023"
          y="433.99997">良</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:48px;font-family:'Potta One';-inkscape-font-specification:'Potta One';text-align:center;letter-spacing:0px;text-anchor:middle;fill:#dddddd;fill-opacity:1;stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
-       x="96.000008"
+       x="192.00002"
        y="433.99997"
        id="text14410-7"><tspan
          sodipodi:role="line"
          id="tspan14410-3"
-         x="96.000008"
+         x="192.00002"
          y="433.99997">可</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:48px;font-family:'Potta One';-inkscape-font-specification:'Potta One';text-align:center;letter-spacing:0px;text-anchor:middle;fill:#006ff9;fill-opacity:1;stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
-       x="192.00003"
+       x="320.00003"
        y="433.99994"
        id="text14410-1"><tspan
          sodipodi:role="line"
          id="tspan14410-0"
-         x="192.00003"
+         x="320.00003"
          y="433.99994"
          style="font-size:48px;stroke-width:4;stroke-dasharray:none">不可</tspan></text>
   </g>
