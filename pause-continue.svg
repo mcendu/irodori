@@ -2,9 +2,9 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   width="480"
+   width="384"
    height="96"
-   viewBox="0 0 480 96"
+   viewBox="0 0 384 96"
    version="1.1"
    id="svg1"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
@@ -65,7 +65,7 @@
     <rect
        style="fill:url(#linearGradient2);stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers"
        id="rect1"
-       width="464"
+       width="368"
        height="88"
        x="8"
        y="4"
@@ -73,22 +73,22 @@
     <text
        xml:space="preserve"
        style="font-size:42.6667px;line-height:1.2;font-family:'Potta One';-inkscape-font-specification:'Potta One';text-align:end;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;text-anchor:end;fill:#f9f9f9;stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers"
-       x="455.99927"
+       x="359.99948"
        y="48.000309"
        id="text2"><tspan
          sodipodi:role="line"
          id="tspan2"
-         x="455.99927"
+         x="359.99948"
          y="48.000309">継續遊戯</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:26.6667px;line-height:1.2;font-family:'Potta One';-inkscape-font-specification:'Potta One';text-align:end;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;text-anchor:end;fill:#f9f9f9;stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers"
-       x="455.99924"
+       x="359.99945"
        y="80.00029"
        id="text3"><tspan
          sodipodi:role="line"
          id="tspan3"
-         x="455.99924"
+         x="359.99945"
          y="80.00029">Continue</tspan></text>
     <path
        style="fill:#f9f9f9;stroke:#000000;stroke-width:2;stroke-linejoin:round"

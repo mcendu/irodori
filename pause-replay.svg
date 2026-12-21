@@ -2,9 +2,9 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   width="480"
+   width="384"
    height="96"
-   viewBox="0 0 480 96"
+   viewBox="0 0 384 96"
    version="1.1"
    id="svg1"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
@@ -65,7 +65,7 @@
     <rect
        style="fill:url(#linearGradient2);stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers"
        id="rect1"
-       width="464"
+       width="368"
        height="88"
        x="8"
        y="4"
@@ -73,22 +73,22 @@
     <text
        xml:space="preserve"
        style="font-size:42.6667px;line-height:1.2;font-family:'Potta One';-inkscape-font-specification:'Potta One';text-align:end;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;text-anchor:end;fill:#f9f9f9;stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers"
-       x="455.99954"
+       x="359.99905"
        y="47.999996"
        id="text2"><tspan
          sodipodi:role="line"
          id="tspan2"
-         x="455.99954"
+         x="359.99905"
          y="47.999996">回放</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:26.6667px;line-height:1.2;font-family:'Potta One';-inkscape-font-specification:'Potta One';text-align:end;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;text-anchor:end;fill:#f9f9f9;stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers"
-       x="455.99951"
+       x="359.99902"
        y="79.999977"
        id="text3"><tspan
          sodipodi:role="line"
          id="tspan3"
-         x="455.99951"
+         x="359.99902"
          y="79.999977">Watch Replay</tspan></text>
   </g>
   <g
@@ -98,6 +98,6 @@
     <path
        id="rect3"
        style="fill:#f9f9f9;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none;paint-order:normal"
-       d="M 69.330078 21.923828 L 22.964844 34.347656 L 25.035156 42.076172 L 71.400391 29.652344 L 69.330078 21.923828 z M 25.035156 42.076172 L 25.035156 74.076172 L 73.035156 74.076172 L 73.035156 42.076172 L 25.035156 42.076172 z M 43 50.5 L 56 58 L 43 65.5 L 43 50.5 z " />
+       d="M 69.330078,21.923828 22.964844,34.347656 25.035156,42.076172 71.400391,29.652344 Z M 25.035156,42.076172 v 32 h 48 v -32 z M 43,50.5 56,58 43,65.5 Z" />
   </g>
 </svg>
