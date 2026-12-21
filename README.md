@@ -14,6 +14,7 @@ The following tools are required:
 
   - GNU make
   - Inkscape (needs to be in PATH, not merely installed)
+  - Python 3
   - C11 compiler (GCC or Clang recommended)
   - SDL3 and SDL3\_image, including development files
   - glslang
@@ -21,15 +22,16 @@ The following tools are required:
 On Debian, Ubuntu or other Debian derivatives:
 
 ```console
-# apt install make inkscape gcc libsdl3-dev libsdl3-image-dev \
+# apt-get install \
+    make inkscape python gcc libsdl3-dev libsdl3-image-dev \
     glslang-tools
 ```
 
 On an RPM-based Linux distribution, like RHEL, Fedora, or Rocky:
 
 ```console
-# dnf install make inkscape gcc SDL3-devel SDL3_image-devel \
-    glslang
+# dnf install \
+    make inkscape python3 gcc SDL3-devel SDL3_image-devel glslang
 ```
 
 On Windows, the tools can be installed in [MSYS2] using Pacman:
@@ -38,6 +40,7 @@ On Windows, the tools can be installed in [MSYS2] using Pacman:
 $ pacman -S \
     mingw-w64-ucrt-x86_64-make \
     mingw-w64-ucrt-x86_64-inkscape \
+    mingw-w64-ucrt-x86_64-python \
     mingw-w64-ucrt-x86_64-gcc \
     mingw-w64-ucrt-x86_64-sdl3 \
     mingw-w64-ucrt-x86_64-sdl3-image \
