@@ -3,8 +3,8 @@
 
 <svg
    width="1024"
-   height="90"
-   viewBox="0 0 1024 90"
+   height="100"
+   viewBox="0 0 1024 100"
    version="1.1"
    id="svg1"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
@@ -24,15 +24,15 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
-     inkscape:zoom="0.93981481"
-     inkscape:cx="603.31034"
-     inkscape:cy="-36.70936"
+     inkscape:zoom="2.8284271"
+     inkscape:cx="357.08892"
+     inkscape:cy="34.117902"
      inkscape:window-width="2270"
      inkscape:window-height="1224"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer2" />
+     inkscape:current-layer="layer3" />
   <defs
      id="defs1">
     <linearGradient
@@ -43,7 +43,8 @@
        y1="680"
        x2="0"
        y2="768"
-       gradientUnits="userSpaceOnUse" />
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(0,10)" />
     <linearGradient
        id="linearGradient9"
        inkscape:collect="always">
@@ -73,14 +74,14 @@
            width="1024"
            height="90"
            x="0"
-           y="0"
+           y="10"
            inkscape:label="Outline" />
         <rect
            style="fill:url(#linearGradient10);fill-opacity:1;stroke:none;stroke-width:2;stroke-linejoin:round;paint-order:stroke fill markers"
            id="bg"
            height="88"
            x="0"
-           y="2"
+           y="12"
            width="1024"
            inkscape:label="Background" />
       </g>
@@ -91,22 +92,28 @@
        inkscape:label="Profile">
       <rect
          style="fill:#ffcf10;fill-opacity:1;stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
-         id="profile-outline"
-         width="332"
-         height="86"
-         x="624"
-         y="9"
+         id="profile-frame"
+         width="329"
+         height="103"
+         x="592"
+         y="2"
          rx="4"
          inkscape:label="Outline" />
       <rect
          style="fill:#303030;fill-opacity:1;stroke:none;stroke-width:2;stroke-linejoin:round;paint-order:stroke fill markers"
          id="profile"
-         width="328"
+         width="325"
          height="82"
-         x="626"
-         y="11"
+         x="594"
+         y="21"
          inkscape:label="Background"
          rx="2" />
+      <text
+         xml:space="preserve"
+         style="font-size:13.3333px;line-height:1.2;font-family:'Potta One';-inkscape-font-specification:'Potta One';text-align:start;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:2;stroke-linejoin:round;paint-order:stroke fill markers"
+         x="598"
+         y="17"
+         id="profile-label">玩家档案 Profile</text>
     </g>
   </g>
 </svg>

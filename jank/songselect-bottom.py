@@ -61,11 +61,28 @@ if __name__ == "__main__":
     bg = tree.find(".//*[@id='bg']")
 
     if outline is None or bg is None:
-        print("cannot find outline or bg to adjust", file=sys.stderr)
+        print("cannot find #bg or #bg-outline", file=sys.stderr)
         exit(1)
 
     outline.set("width", str(args.screen_width))
     bg.set("width", str(args.screen_width))
+
+    # also adjust profile box for widescreen
+    if args.screen_width > 1024:
+        frame = tree.find(".//*[@id='profile-frame']")
+        profile = tree.find(".//*[@id='profile']")
+        label = tree.find(".//*[@id='profile-label']")
+
+        if frame is None or profile is None or label is None:
+            print(
+                "cannot find #profile, #profile-frame or #profile-label",
+                file=sys.stderr,
+            )
+            exit(1)
+
+        frame.set("x", str(int(frame.get("x", 0)) + 32))
+        profile.set("x", str(int(profile.get("x", 0)) + 32))
+        label.set("x", str(int(label.get("x", 0)) + 32))
 
     tree.write(
         args.output,
