@@ -70,6 +70,23 @@ To compile irodori:
 $ make
 ```
 
+irodori is compiled for a 4:3 aspect ratio by default. To compile for
+a different aspect ratio, use the WIDTH variable:
+
+```console
+$ make WIDTH=1366
+```
+
+Here is a list of common aspect ratios and their respective WIDTH
+values:
+
+| Aspect ratio | WIDTH |
+|--------------|------:|
+| 4:3          |  1024 |
+| 16:10        |  1229 |
+| 16:9         |  1366 |
+| 7:3 (21:9)   |  1792 |
+
 To install irodori, open the generated OSK file whose filename starts
 with `irodori`.
 

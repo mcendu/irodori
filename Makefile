@@ -9,6 +9,8 @@ TAIKO_TITLE_LANG="ja"
 INKSCAPE=inkscape
 INKSCAPE_FLAGS=-b "\#000000" -y 0.0
 
+WIDTH=1024
+
 IMAGES_FOLLOWPOINT=\
 	followpoint-0.png \
 	followpoint-1.png \
@@ -443,6 +445,11 @@ IMAGES_SD=\
 	mania-tailS-mid.png \
 	mania-tailU-mid.png \
 	mania-warningarrow.png \
+	menu-back.png \
+	mode-fruits-small.png \
+	mode-mania-small.png \
+	mode-osu-small.png \
+	mode-taiko-small.png \
 	pause-back.png \
 	pause-continue.png \
 	pause-replay.png \
@@ -493,6 +500,14 @@ IMAGES_SD=\
 	score-percent.png \
 	score-pp.png \
 	score-x.png \
+	selection-mode.png \
+	selection-mode-over.png \
+	selection-mods.png \
+	selection-mods-over.png \
+	selection-options.png \
+	selection-options-over.png \
+	selection-random.png \
+	selection-random-over.png \
 	sliderb.png \
 	sliderendcircle.png \
 	sliderendcircleoverlay.png \
@@ -500,6 +515,7 @@ IMAGES_SD=\
 	sliderfollowcircle.png \
 	sliderscorepoint.png \
 	$(IMAGES_SLIDERTICKMISS) \
+	songselect-bottom.png \
 	spinner-approachcircle.png \
 	spinner-background.png \
 	spinner-circle.png \
@@ -687,6 +703,10 @@ taiko-hit300k@2x: tools/taiko-explosion animations/taiko-hitexplosion@2x.png
 	tools/taiko-explosion --hd -t 2 -o taiko-hit300k animations/taiko-hitexplosion@2x.png
 	touch taiko-hit300k@2x
 $(IMAGES_TAIKO_HIT300K:.png=@2x.png): taiko-hit300k@2x
+
+songselect-bottom.svg: jank/songselect-bottom.py jank/songselect-bottom.svg
+	jank/songselect-bottom.py -w $(WIDTH) jank/songselect-bottom.svg \
+		songselect-bottom.svg
 
 .PHONY: tools
 tools:

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1024"
+   height="90"
+   viewBox="0 0 1024 90"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="songselect-bottom.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="0.93981481"
+     inkscape:cx="603.31034"
+     inkscape:cy="-36.70936"
+     inkscape:window-width="2270"
+     inkscape:window-height="1224"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer2" />
+  <defs
+     id="defs1">
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient9"
+       id="linearGradient10"
+       x1="0"
+       y1="680"
+       x2="0"
+       y2="768"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       id="linearGradient9"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#f1f1f1;stop-opacity:1;"
+         offset="0"
+         id="stop9" />
+      <stop
+         style="stop-color:#d4d4d4;stop-opacity:1;"
+         offset="1"
+         id="stop10" />
+    </linearGradient>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       inkscape:groupmode="layer"
+       id="layer2"
+       inkscape:label="Bottom background">
+      <g
+         id="g9">
+        <rect
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:2;stroke-linejoin:round;paint-order:stroke fill markers"
+           id="bg-outline"
+           width="1024"
+           height="90"
+           x="0"
+           y="0"
+           inkscape:label="Outline" />
+        <rect
+           style="fill:url(#linearGradient10);fill-opacity:1;stroke:none;stroke-width:2;stroke-linejoin:round;paint-order:stroke fill markers"
+           id="bg"
+           height="88"
+           x="0"
+           y="2"
+           width="1024"
+           inkscape:label="Background" />
+      </g>
+    </g>
+    <g
+       inkscape:groupmode="layer"
+       id="layer3"
+       inkscape:label="Profile">
+      <rect
+         style="fill:#ffcf10;fill-opacity:1;stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+         id="profile-outline"
+         width="332"
+         height="86"
+         x="624"
+         y="9"
+         rx="4"
+         inkscape:label="Outline" />
+      <rect
+         style="fill:#303030;fill-opacity:1;stroke:none;stroke-width:2;stroke-linejoin:round;paint-order:stroke fill markers"
+         id="profile"
+         width="328"
+         height="82"
+         x="626"
+         y="11"
+         inkscape:label="Background"
+         rx="2" />
+    </g>
+  </g>
+</svg>

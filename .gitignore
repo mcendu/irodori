@@ -2,7 +2,11 @@
 *.png
 *.osk
 
-# generated assets
+# osu!(stable) jank
+songselect-bottom.svg
+!jank/*.svg
+
+# animations
 followpoint
 followpoint-*.svg
 hit0
