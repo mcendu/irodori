@@ -3,8 +3,8 @@
 
 <svg
    width="286"
-   height="100"
-   viewBox="0 0 286 100"
+   height="768"
+   viewBox="0 0 286 768"
    version="1.1"
    id="svg1"
    sodipodi:docname="selection-mode.svg"
@@ -24,15 +24,15 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
-     inkscape:zoom="11.313708"
-     inkscape:cx="65.495766"
-     inkscape:cy="19.843184"
+     inkscape:zoom="1"
+     inkscape:cx="-98.5"
+     inkscape:cy="335"
      inkscape:window-width="2270"
      inkscape:window-height="1224"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="g3"
+     inkscape:current-layer="overlays"
      showgrid="true">
     <inkscape:grid
        id="grid8"
@@ -51,6 +51,18 @@
   </sodipodi:namedview>
   <defs
      id="defs1">
+    <linearGradient
+       id="linearGradient5"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="stop5" />
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="1"
+         id="stop8" />
+    </linearGradient>
     <inkscape:path-effect
        effect="fillet_chamfer"
        id="path-effect8"
@@ -260,7 +272,8 @@
        y1="19"
        x2="249"
        y2="97"
-       gradientUnits="userSpaceOnUse" />
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(0,668)" />
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient6"
@@ -270,7 +283,50 @@
        y1="-25"
        x2="249"
        y2="53"
-       gradientTransform="translate(0,44)" />
+       gradientTransform="translate(0,712)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient6-1"
+       id="linearGradient40"
+       x1="-24"
+       y1="0"
+       x2="-24"
+       y2="112"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.1149826,0,0,1,752.7596,0)" />
+    <linearGradient
+       id="linearGradient6-1"
+       inkscape:label="dark pink">
+      <stop
+         style="stop-color:#ff68a7;stop-opacity:1;"
+         offset="0"
+         id="stop6-3" />
+      <stop
+         style="stop-color:#cb447f;stop-opacity:1;"
+         offset="1"
+         id="stop7-6" />
+    </linearGradient>
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask8">
+      <rect
+         style="fill:url(#linearGradient9);fill-opacity:1;stroke:none;stroke-width:2;stroke-linejoin:round;paint-order:stroke fill markers"
+         id="rect8"
+         width="640"
+         height="56"
+         x="726"
+         y="0" />
+    </mask>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5"
+       id="linearGradient9"
+       gradientUnits="userSpaceOnUse"
+       x1="-640"
+       y1="24"
+       x2="-608"
+       y2="24"
+       gradientTransform="translate(1366)" />
   </defs>
   <g
      inkscape:label="Hitboxes"
@@ -284,7 +340,7 @@
        width="117"
        height="84"
        x="1185"
-       y="511"
+       y="1179"
        inkscape:label="Random hitbox" />
     <rect
        style="fill:#ff00ff;fill-opacity:1;stroke-width:4;paint-order:stroke fill markers"
@@ -292,7 +348,7 @@
        width="154"
        height="100"
        x="1108"
-       y="495"
+       y="1163"
        inkscape:label="Mods hitbox" />
     <rect
        style="fill:#7f00ff;fill-opacity:1;stroke-width:4;paint-order:stroke fill markers"
@@ -300,15 +356,15 @@
        width="120"
        height="100"
        x="1016"
-       y="495"
+       y="1163"
        inkscape:label="Mode hitbox" />
     <rect
-       style="fill:#007fff;fill-opacity:1;stroke-width:4;paint-order:stroke fill markers"
+       style="display:inline;fill:#007fff;fill-opacity:1;stroke-width:4;paint-order:stroke fill markers"
        id="rect1"
        width="40"
        height="42"
        x="1262"
-       y="553"
+       y="1221"
        inkscape:label="Options hitbox" />
   </g>
   <g
@@ -321,13 +377,14 @@
        width="34"
        height="34"
        x="249"
-       y="19"
+       y="687"
        ry="5"
        inkscape:label="Random BG" />
     <g
        id="g27"
        inkscape:label="Random Icon"
-       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-dasharray:none;stroke-opacity:1">
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-dasharray:none;stroke-opacity:1"
+       transform="translate(0,668)">
       <path
          style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
          d="m 253,29 v 4 h 3 c 5,0 6,3 9,6 3,3 5,6 9,6 v 4 l 6,-6 -6,-6 v 4 c -4,0 -6,-5 -9,-8 -3,-3 -5,-4 -9,-4 z"
@@ -356,7 +413,8 @@
        style="display:inline" />
     <g
        id="g25"
-       inkscape:label="Mods label">
+       inkscape:label="Mods label"
+       transform="translate(0,668)">
       <g
          id="text23"
          style="font-size:13.3333px;line-height:1.2;font-family:'Potta One';-inkscape-font-specification:'Potta One';text-align:center;letter-spacing:0px;text-anchor:middle;display:inline;fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;paint-order:stroke fill markers"
@@ -392,7 +450,7 @@
     <g
        id="g29"
        inkscape:label="Mods icon"
-       transform="translate(0,-4)">
+       transform="translate(0,664)">
       <rect
          style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-linejoin:round;paint-order:stroke fill markers"
          id="rect7"
@@ -445,7 +503,7 @@
     <g
        id="g9"
        inkscape:label="Mode BG"
-       transform="translate(1)"
+       transform="translate(1,668)"
        style="display:inline">
       <path
          style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:4;paint-order:stroke fill markers"
@@ -472,7 +530,8 @@
     <g
        id="g19-7"
        inkscape:label="Mode label"
-       style="display:inline">
+       style="display:inline"
+       transform="translate(0,668)">
       <g
          id="text17-0"
          style="font-size:13.3333px;line-height:1.2;font-family:'Potta One';-inkscape-font-specification:'Potta One';text-align:center;letter-spacing:0px;text-anchor:middle;fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;paint-order:stroke fill markers"
@@ -508,7 +567,7 @@
     <g
        id="g33"
        inkscape:label="Mode icons"
-       transform="translate(0,3)">
+       transform="translate(0,671)">
       <g
          id="g32"
          inkscape:label="Mode icons outline">
@@ -607,12 +666,13 @@
        width="34"
        height="34"
        x="249"
-       y="63"
+       y="731"
        ry="5"
        inkscape:label="Options BG" />
     <g
        id="g46"
-       inkscape:label="Options Icon">
+       inkscape:label="Options Icon"
+       transform="translate(0,668)">
       <path
          id="path28"
          style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
@@ -673,6 +733,65 @@
          height="36"
          x="472"
          y="730" />
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="overlays"
+     inkscape:label="Top right">
+    <g
+       id="g42"
+       inkscape:label="Cover"
+       transform="translate(-1366)"
+       mask="url(#mask8)">
+      <rect
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:4.22371;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+         id="rect40"
+         width="640"
+         height="56"
+         x="726"
+         y="0" />
+      <rect
+         style="fill:url(#linearGradient40);fill-opacity:1;stroke:none;stroke-width:4.22371;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+         id="rect39"
+         width="640"
+         height="54"
+         x="726"
+         y="0" />
+    </g>
+    <g
+       id="g44"
+       inkscape:label="Group &amp; Sort"
+       transform="translate(-1366)">
+      <rect
+         style="fill:#ffcf10;fill-opacity:1;stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+         id="rect43"
+         width="525.5"
+         height="27.5"
+         x="828"
+         y="26.5"
+         rx="6.5"
+         inkscape:label="Background" />
+      <text
+         xml:space="preserve"
+         style="font-size:21.3333px;line-height:1.2;font-family:'Potta One';-inkscape-font-specification:'Potta One';text-align:end;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;text-anchor:end;fill:#000000;fill-opacity:1;stroke:none;stroke-width:4;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+         x="880"
+         y="48"
+         id="text45"><tspan
+           sodipodi:role="line"
+           id="tspan45"
+           x="880"
+           y="48">分類</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:21.3333px;line-height:1.2;font-family:'Potta One';-inkscape-font-specification:'Potta One';text-align:end;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;text-anchor:end;fill:#000000;fill-opacity:1;stroke:none;stroke-width:4;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+         x="1152"
+         y="48"
+         id="text46"><tspan
+           sodipodi:role="line"
+           id="tspan46"
+           x="1152"
+           y="48">排序</tspan></text>
     </g>
   </g>
 </svg>

@@ -458,6 +458,7 @@ IMAGES_SD=\
 	pippidonfail.png \
 	pippidonidle.png \
 	pippidonkiai.png \
+	rank-forum.png \
 	ranking-A.png \
 	ranking-A-small.png \
 	ranking-B.png \
@@ -508,6 +509,7 @@ IMAGES_SD=\
 	selection-options-over.png \
 	selection-random.png \
 	selection-random-over.png \
+	selection-tab.png \
 	sliderb.png \
 	sliderendcircle.png \
 	sliderendcircleoverlay.png \
@@ -516,6 +518,7 @@ IMAGES_SD=\
 	sliderscorepoint.png \
 	$(IMAGES_SLIDERTICKMISS) \
 	songselect-bottom.png \
+	songselect-top.png \
 	spinner-approachcircle.png \
 	spinner-background.png \
 	spinner-circle.png \
@@ -703,6 +706,10 @@ taiko-hit300k@2x: tools/taiko-explosion animations/taiko-hitexplosion@2x.png
 	tools/taiko-explosion --hd -t 2 -o taiko-hit300k animations/taiko-hitexplosion@2x.png
 	touch taiko-hit300k@2x
 $(IMAGES_TAIKO_HIT300K:.png=@2x.png): taiko-hit300k@2x
+
+selection-mode.svg: jank/selection-mode.py jank/selection-mode.svg
+	jank/selection-mode.py -w $(WIDTH) jank/selection-mode.svg \
+		selection-mode.svg
 
 songselect-bottom.svg: jank/songselect-bottom.py jank/songselect-bottom.svg
 	jank/songselect-bottom.py -w $(WIDTH) jank/songselect-bottom.svg \

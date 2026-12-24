@@ -23,7 +23,6 @@ Aspect ratio is specified as pixels per row under 768p, e.g. 1024 means
 """
 
 from argparse import ArgumentParser
-from xml.etree.ElementTree import Element
 import sys
 import xml.etree.ElementTree as etree
 

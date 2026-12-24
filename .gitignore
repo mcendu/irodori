@@ -3,6 +3,7 @@
 *.osk
 
 # osu!(stable) jank
+selection-mode.svg
 songselect-bottom.svg
 !jank/*.svg
 
