@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="256"
+   height="256"
+   viewBox="0 0 256 256"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="mode-osu.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="2.0273438"
+     inkscape:cx="136.87861"
+     inkscape:cy="143.53757"
+     inkscape:window-width="2270"
+     inkscape:window-height="1224"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <clipPath
+       id="clip0_16514_25">
+      <rect
+         width="24"
+         height="24"
+         fill="white"
+         id="rect4" />
+    </clipPath>
+    <clipPath
+       id="clip1_16514_25">
+      <rect
+         width="24"
+         height="24"
+         fill="white"
+         transform="translate(0 34)"
+         id="rect5" />
+    </clipPath>
+    <clipPath
+       id="clip2_16514_25">
+      <rect
+         width="24"
+         height="24"
+         fill="white"
+         transform="translate(0 68)"
+         id="rect6" />
+    </clipPath>
+    <clipPath
+       id="clip3_16514_25">
+      <rect
+         width="24"
+         height="24"
+         fill="white"
+         transform="translate(0 102)"
+         id="rect7" />
+    </clipPath>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       clip-path="url(#clip0_16514_25)"
+       id="g1"
+       transform="matrix(10,0,0,10,8,8)"
+       style="fill:#ffffff;fill-opacity:1">
+      <path
+         d="M 21.9574,12 C 21.9574,6.50043 17.4996,2.04255 12,2.04255 6.50043,2.04255 2.04255,6.50043 2.04255,12 c 0,5.4996 4.45788,9.9574 9.95745,9.9574 5.4996,0 9.9574,-4.4578 9.9574,-9.9574 z M 7.32766,0.944681 C 8.80851,0.316596 10.3813,0 12,0 c 1.6187,0 3.1915,0.316596 4.6723,0.944681 1.4298,0.602549 2.7115,1.465529 3.8145,2.568509 1.0979,1.10298 1.966,2.38468 2.5685,3.81447 C 23.6834,8.80851 24,10.3813 24,12 c 0,1.6187 -0.3166,3.1915 -0.9447,4.6723 -0.6025,1.4298 -1.4655,2.7115 -2.5685,3.8145 -1.103,1.0979 -2.3847,1.966 -3.8145,2.5685 C 15.1915,23.6834 13.6187,24 12,24 10.3813,24 8.80851,23.6834 7.32766,23.0553 5.89787,22.4528 4.61617,21.5898 3.51319,20.4868 2.41532,19.3838 1.54723,18.1021 0.944681,16.6723 0.316596,15.1915 0,13.6187 0,12 0,10.3813 0.316596,8.80851 0.944681,7.32766 1.54723,5.89787 2.41021,4.61617 3.51319,3.51319 4.61617,2.41532 5.89787,1.54723 7.32766,0.944681 Z M 12,4.34042 c -4.22809,0 -7.65958,3.43149 -7.65958,7.65958 0,4.2281 3.43149,7.6596 7.65958,7.6596 4.2281,0 7.6596,-3.4315 7.6596,-7.6596 0,-4.22809 -3.4315,-7.65958 -7.6596,-7.65958 z"
+         fill-rule="evenodd"
+         clip-rule="evenodd"
+         id="path1"
+         style="fill:#ffffff;fill-opacity:1" />
+    </g>
+  </g>
+</svg>

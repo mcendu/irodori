@@ -446,9 +446,14 @@ IMAGES_SD=\
 	mania-tailU-mid.png \
 	mania-warningarrow.png \
 	menu-back.png \
+	menu-button-background.png \
+	mode-fruits.png \
 	mode-fruits-small.png \
+	mode-mania.png \
 	mode-mania-small.png \
+	mode-osu.png \
 	mode-osu-small.png \
+	mode-taiko.png \
 	mode-taiko-small.png \
 	pause-back.png \
 	pause-continue.png \
@@ -527,6 +532,7 @@ IMAGES_SD=\
 	spinner-rpm.png \
 	spinner-spin.png \
 	spinner-warning.png \
+	star2.png \
 	taiko-bar-left.png \
 	taiko-bar-right.png \
 	taiko-bar-right-glow.png \
