@@ -82,11 +82,13 @@ values:
 
 | Aspect ratio | WIDTH |
 |--------------|------:|
-| 5:4          |   960 |
 | 4:3          |  1024 |
-| 16:10        |  1229 |
+| 3:2          |  1152 |
+| 8:5 (16:10)  |  1229 |
 | 16:9         |  1366 |
 | 7:3 (21:9)   |  1792 |
+| 43:18        |  1835 |
+| 32:9         |  2731 |
 
 To install irodori, open the generated OSK file whose filename starts
 with `irodori`.
