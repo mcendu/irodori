@@ -44,7 +44,12 @@ if __name__ == "__main__":
         print("input is not an SVG, panicking", file=sys.stderr)
         exit(1)
 
-    overlay_width = args.screen_width - 224
+    if args.screen_width > 1024:
+        # widescreen
+        overlay_width = args.screen_width - 224
+    else:
+        # standard
+        overlay_width = args.screen_width - 192
 
     height = int(root.get("height", "0"))
     root.set("width", str(overlay_width))
@@ -57,6 +62,14 @@ if __name__ == "__main__":
         print("cannot find #overlays", file=sys.stderr)
     else:
         overlays.set("transform", f"translate({overlay_width})")
+
+    # antifringe rectangle is used in sd and invisible in hd
+    antifringe = tree.find(".//*[@id='antifringe']")
+
+    if antifringe is None:
+        print("cannot find #antifringe", file=sys.stderr)
+    elif args.screen_width > 1024:
+        antifringe.set("style", "display:none")
 
     tree.write(
         args.output,
