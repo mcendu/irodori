@@ -72,15 +72,26 @@ if __name__ == "__main__":
         antifringe.set("style", "display:none")
 
     # z-order of random and option buttons depend on aspect ratio;
-    # cutoff point is somewhere between 1229 (16:10) and 1366 (16:9)
+    # cutoff point is between 1152 (3:2) and 1229 (16:10).
+    # the appearance of 5th tab is also around the cutoff point.
     random = tree.find(".//*[@id='random']")
     options = tree.find(".//*[@id='options']")
 
     if random is None or options is None:
         print("cannot find #random or #options", file=sys.stderr)
-    elif args.screen_width < 1366:
+    elif args.screen_width < 1229:
         random.set("transform", "translate(0,44)")
         options.set("transform", "translate(0, -44)")
+
+    cover_wide = tree.find(".//*[@id='cover-wide']")
+    cover_standard = tree.find(".//*[@id='cover-standard']")
+
+    if cover_wide is None or cover_standard is None:
+        print("cannot find #cover-wide or #cover-standard", file=sys.stderr)
+    elif args.screen_width < 1229:
+        cover_wide.set("style", "display:none")
+    else:
+        cover_standard.set("style", "display:none")
 
     tree.write(
         args.output,

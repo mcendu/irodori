@@ -45,8 +45,8 @@ if __name__ == "__main__":
     height = int(root.get("height", 0))
 
     # z-order of random and option buttons depend on aspect ratio;
-    # cutoff point is somewhere between 1229 (16:10) and 1366 (16:9)
-    if args.screen_width < 1366:
+    # cutoff point is between 1152 (3:2) and 1229 (16:10)
+    if args.screen_width < 1229:
         height = 88 if height <= 44 else 44
 
     root.set("height", str(height))

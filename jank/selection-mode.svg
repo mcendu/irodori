@@ -24,15 +24,15 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
-     inkscape:zoom="1"
-     inkscape:cx="179.5"
-     inkscape:cy="599"
+     inkscape:zoom="8"
+     inkscape:cx="-585.9375"
+     inkscape:cy="10.875"
      inkscape:window-width="2270"
      inkscape:window-height="1224"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="random"
+     inkscape:current-layer="overlays"
      showgrid="true">
     <inkscape:grid
        id="grid8"
@@ -316,37 +316,56 @@
        x2="-576"
        y2="112"
        gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1456"
+       id="linearGradient21"
+       x1="-633"
+       y1="55"
+       x2="-640"
+       y2="55"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient6-1"
+       id="linearGradient8"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.18815332,0,0,1,-635.48432,0)"
+       x1="-24"
+       y1="0"
+       x2="-24"
+       y2="112" />
     <mask
        maskUnits="userSpaceOnUse"
-       id="mask1">
+       id="mask27">
       <g
-         id="g16"
+         id="g31"
          inkscape:label="Cover mask"
          transform="matrix(1.1034483,0,0,1,1366,0)">
         <rect
            style="fill:#ffffff;fill-opacity:1;stroke-width:3.02372;stroke-linecap:square;stroke-linejoin:round;paint-order:stroke fill markers"
-           id="rect5"
+           id="rect27"
            width="580"
            height="32"
            x="-580"
            y="24" />
         <rect
-           style="fill:url(#linearGradient17);fill-opacity:1;stroke:none;stroke-width:0.16903;stroke-linejoin:round;paint-order:stroke fill markers"
-           id="rect14"
+           style="fill:url(#linearGradient31);fill-opacity:1;stroke:none;stroke-width:0.16903;stroke-linejoin:round;paint-order:stroke fill markers"
+           id="rect28"
            width="8"
            height="32"
            x="-580"
            y="24" />
         <rect
-           style="fill:url(#linearGradient18);fill-opacity:1;stroke-width:4;stroke-linecap:square;stroke-linejoin:round;paint-order:stroke fill markers"
-           id="rect15"
+           style="fill:url(#linearGradient32);fill-opacity:1;stroke-width:4;stroke-linecap:square;stroke-linejoin:round;paint-order:stroke fill markers"
+           id="rect29"
            width="48"
            height="2"
            x="-580"
            y="54" />
         <rect
-           style="fill:url(#linearGradient19);stroke-width:4;stroke-linecap:square;stroke-linejoin:round;paint-order:stroke fill markers"
-           id="rect16"
+           style="fill:url(#linearGradient33);stroke-width:4;stroke-linecap:square;stroke-linejoin:round;paint-order:stroke fill markers"
+           id="rect30"
            width="580"
            height="4"
            x="-580"
@@ -356,7 +375,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient1456"
-       id="linearGradient17"
+       id="linearGradient31"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.0137931,0,0,0.57142855,-572,23.999999)"
        x1="-580.00012"
@@ -366,7 +385,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient1456"
-       id="linearGradient18"
+       id="linearGradient32"
        gradientUnits="userSpaceOnUse"
        x1="-553"
        y1="56"
@@ -375,7 +394,56 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient1456"
-       id="linearGradient19"
+       id="linearGradient33"
+       gradientUnits="userSpaceOnUse"
+       x1="-577"
+       y1="24"
+       x2="-577"
+       y2="28" />
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask44">
+      <g
+         id="g46"
+         inkscape:label="Outline mask"
+         transform="translate(-60)">
+        <rect
+           style="fill:#ffffff;fill-opacity:1;stroke-width:1.30479;stroke-linecap:square;stroke-linejoin:round;paint-order:stroke fill markers"
+           id="rect44"
+           width="108"
+           height="32"
+           x="-580"
+           y="24" />
+        <rect
+           style="fill:url(#linearGradient46);fill-opacity:1;stroke:none;stroke-width:0.16903;stroke-linejoin:round;paint-order:stroke fill markers"
+           id="rect45"
+           width="8"
+           height="32"
+           x="-580"
+           y="24" />
+        <rect
+           style="fill:url(#linearGradient47);stroke-width:4;stroke-linecap:square;stroke-linejoin:round;paint-order:stroke fill markers"
+           id="rect46"
+           width="580"
+           height="4"
+           x="-580"
+           y="24" />
+      </g>
+    </mask>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1456"
+       id="linearGradient46"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.0137931,0,0,0.57142857,-572,24)"
+       x1="-580.00012"
+       y1="38"
+       x2="0"
+       y2="38" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1456"
+       id="linearGradient47"
        gradientUnits="userSpaceOnUse"
        x1="-577"
        y1="24"
@@ -785,10 +853,9 @@
      id="overlays"
      inkscape:label="Top right">
     <g
-       id="g42"
-       inkscape:label="Cover"
+       id="cover-standard"
        transform="matrix(0.90625,0,0,1,-1237.9375,0)"
-       mask="url(#mask1)">
+       mask="url(#mask27)">
       <rect
          style="fill:url(#linearGradient1467);fill-opacity:1;stroke-width:4;stroke-linecap:square;stroke-linejoin:round;paint-order:stroke fill markers"
          id="antifringe"
@@ -805,6 +872,26 @@
          height="54"
          x="726"
          y="0" />
+    </g>
+    <g
+       id="cover-wide"
+       mask="url(#mask44)"
+       style="display:inline">
+      <rect
+         style="fill:url(#linearGradient8);fill-opacity:1;stroke:none;stroke-width:1.73507;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+         id="rect8"
+         width="108"
+         height="54"
+         x="-640"
+         y="0" />
+      <rect
+         style="fill:url(#linearGradient21);fill-opacity:1;stroke-width:7.856;stroke-linecap:square;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers"
+         id="outline-1"
+         width="108"
+         height="2"
+         x="-640"
+         y="54"
+         inkscape:label="Outline" />
     </g>
     <g
        id="g44"
