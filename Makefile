@@ -1,4 +1,4 @@
-VERSION=0.5
+VERSION=0.6pre1
 
 PLAYER="Pippi"
 PLAYER_LANG="en"
