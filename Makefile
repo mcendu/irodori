@@ -728,6 +728,8 @@ tools:
 .PHONY: clean
 clean:
 	-cd tools && $(MAKE) clean
+	-rm selection-mode.svg
+	-rm songselect-bottom.svg
 	-rm $(ANIMATIONS)
 	-rm $(IMAGES_FOLLOWPOINT:.png=.svg)
 	-rm $(IMAGES_HIT0:.png=.svg)
