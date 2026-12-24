@@ -72,13 +72,13 @@ if __name__ == "__main__":
         antifringe.set("style", "display:none")
 
     # z-order of random and option buttons depend on aspect ratio;
-    # cutoff point is not before 1152 (3:2)
+    # cutoff point is somewhere between 1229 (16:10) and 1366 (16:9)
     random = tree.find(".//*[@id='random']")
     options = tree.find(".//*[@id='options']")
 
     if random is None or options is None:
         print("cannot find #random or #options", file=sys.stderr)
-    elif args.screen_width <= 1152:
+    elif args.screen_width < 1366:
         random.set("transform", "translate(0,44)")
         options.set("transform", "translate(0, -44)")
 
