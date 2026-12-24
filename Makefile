@@ -717,6 +717,14 @@ selection-mode.svg: jank/selection-mode.py jank/selection-mode.svg
 	jank/selection-mode.py -w $(WIDTH) jank/selection-mode.svg \
 		selection-mode.svg
 
+selection-options-over.svg: jank/switch-random-options.py jank/selection-options-over.svg
+	jank/switch-random-options.py -w $(WIDTH) jank/selection-options-over.svg \
+		selection-options-over.svg
+
+selection-random-over.svg: jank/switch-random-options.py jank/selection-random-over.svg
+	jank/switch-random-options.py -w $(WIDTH) jank/selection-random-over.svg \
+		selection-random-over.svg
+
 songselect-bottom.svg: jank/songselect-bottom.py jank/songselect-bottom.svg
 	jank/songselect-bottom.py -w $(WIDTH) jank/songselect-bottom.svg \
 		songselect-bottom.svg
@@ -729,6 +737,8 @@ tools:
 clean:
 	-cd tools && $(MAKE) clean
 	-rm selection-mode.svg
+	-rm selection-options-over.svg
+	-rm selection-random-over.svg
 	-rm songselect-bottom.svg
 	-rm $(ANIMATIONS)
 	-rm $(IMAGES_FOLLOWPOINT:.png=.svg)

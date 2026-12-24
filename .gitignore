@@ -4,6 +4,8 @@
 
 # osu!(stable) jank
 selection-mode.svg
+selection-options-over.svg
+selection-random-over.svg
 songselect-bottom.svg
 !jank/*.svg
 

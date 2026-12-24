@@ -25,14 +25,14 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      inkscape:zoom="1"
-     inkscape:cx="-436.5"
-     inkscape:cy="86"
+     inkscape:cx="179.5"
+     inkscape:cy="599"
      inkscape:window-width="2270"
      inkscape:window-height="1224"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="overlays"
+     inkscape:current-layer="random"
      showgrid="true">
     <inkscape:grid
        id="grid8"
@@ -272,19 +272,19 @@
        x1="249"
        y1="19"
        x2="249"
-       y2="97"
+       y2="53"
        gradientUnits="userSpaceOnUse"
-       gradientTransform="translate(0,668)" />
+       gradientTransform="translate(0,666)" />
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient6"
        id="linearGradient13"
        gradientUnits="userSpaceOnUse"
        x1="249"
-       y1="-25"
+       y1="19"
        x2="249"
        y2="53"
-       gradientTransform="translate(0,712)" />
+       gradientTransform="translate(0,710)" />
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient6-1"
@@ -318,36 +318,37 @@
        gradientUnits="userSpaceOnUse" />
     <mask
        maskUnits="userSpaceOnUse"
-       id="mask8">
+       id="mask1">
       <g
-         id="g12"
+         id="g16"
+         inkscape:label="Cover mask"
          transform="matrix(1.1034483,0,0,1,1366,0)">
         <rect
            style="fill:#ffffff;fill-opacity:1;stroke-width:3.02372;stroke-linecap:square;stroke-linejoin:round;paint-order:stroke fill markers"
-           id="rect8"
+           id="rect5"
            width="580"
            height="32"
            x="-580"
            y="24" />
         <rect
-           style="fill:url(#linearGradient14);fill-opacity:1;stroke:none;stroke-width:0.16903;stroke-linejoin:round;paint-order:stroke fill markers"
-           id="rect9"
+           style="fill:url(#linearGradient17);fill-opacity:1;stroke:none;stroke-width:0.16903;stroke-linejoin:round;paint-order:stroke fill markers"
+           id="rect14"
            width="8"
            height="32"
            x="-580"
            y="24" />
         <rect
-           style="fill:url(#linearGradient15);fill-opacity:1;stroke-width:4;stroke-linecap:square;stroke-linejoin:round;paint-order:stroke fill markers"
-           id="rect10"
+           style="fill:url(#linearGradient18);fill-opacity:1;stroke-width:4;stroke-linecap:square;stroke-linejoin:round;paint-order:stroke fill markers"
+           id="rect15"
            width="48"
            height="2"
            x="-580"
            y="54" />
         <rect
-           style="fill:url(#linearGradient16);stroke-width:4;stroke-linecap:square;stroke-linejoin:round;paint-order:stroke fill markers"
-           id="rect12"
+           style="fill:url(#linearGradient19);stroke-width:4;stroke-linecap:square;stroke-linejoin:round;paint-order:stroke fill markers"
+           id="rect16"
            width="580"
-           height="3"
+           height="4"
            x="-580"
            y="24" />
       </g>
@@ -355,7 +356,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient1456"
-       id="linearGradient14"
+       id="linearGradient17"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.0137931,0,0,0.57142855,-572,23.999999)"
        x1="-580.00012"
@@ -365,7 +366,7 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient1456"
-       id="linearGradient15"
+       id="linearGradient18"
        gradientUnits="userSpaceOnUse"
        x1="-553"
        y1="56"
@@ -374,54 +375,50 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient1456"
-       id="linearGradient16"
+       id="linearGradient19"
        gradientUnits="userSpaceOnUse"
        x1="-577"
        y1="24"
        x2="-577"
-       y2="26" />
+       y2="28" />
   </defs>
   <g
      inkscape:label="Hitboxes"
      id="layer1-0"
-     transform="translate(-1016,-495)"
+     transform="translate(-1016,173)"
      style="display:none"
      inkscape:groupmode="layer">
     <rect
        style="fill:#00ff00;fill-opacity:1;stroke-width:4;paint-order:stroke fill markers"
        id="rect2"
        width="117"
-       height="84"
+       height="88"
        x="1185"
-       y="1179"
-       inkscape:label="Random hitbox" />
+       y="507" />
     <rect
-       style="fill:#ff00ff;fill-opacity:1;stroke-width:4;paint-order:stroke fill markers"
+       style="display:inline;fill:#ff00ff;fill-opacity:1;stroke-width:4;paint-order:stroke fill markers"
        id="rect3"
        width="154"
        height="100"
        x="1108"
-       y="1163"
-       inkscape:label="Mods hitbox" />
+       y="495" />
     <rect
-       style="fill:#7f00ff;fill-opacity:1;stroke-width:4;paint-order:stroke fill markers"
+       style="display:inline;fill:#7f00ff;fill-opacity:1;stroke-width:4;paint-order:stroke fill markers"
        id="rect6"
        width="120"
        height="100"
        x="1016"
-       y="1163"
-       inkscape:label="Mode hitbox" />
+       y="495" />
     <rect
-       style="display:inline;fill:#007fff;fill-opacity:1;stroke-width:4;paint-order:stroke fill markers"
+       style="fill:#007fff;fill-opacity:1;stroke-width:4;paint-order:stroke fill markers"
        id="rect1"
        width="40"
-       height="42"
+       height="44"
        x="1262"
-       y="1221"
-       inkscape:label="Options hitbox" />
+       y="551" />
   </g>
   <g
-     id="g26"
+     id="random"
      inkscape:label="Random"
      inkscape:groupmode="layer">
     <rect
@@ -430,17 +427,16 @@
        width="34"
        height="34"
        x="249"
-       y="687"
+       y="685"
        ry="5"
        inkscape:label="Random BG" />
     <g
        id="g27"
        inkscape:label="Random Icon"
-       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-dasharray:none;stroke-opacity:1"
-       transform="translate(0,668)">
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-dasharray:none;stroke-opacity:1">
       <path
          style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
-         d="m 253,29 v 4 h 3 c 5,0 6,3 9,6 3,3 5,6 9,6 v 4 l 6,-6 -6,-6 v 4 c -4,0 -6,-5 -9,-8 -3,-3 -5,-4 -9,-4 z"
+         d="m 253,695 v 4 h 3 c 5,0 6,3 9,6 3,3 5,6 9,6 v 4 l 6,-6 -6,-6 v 4 c -4,0 -6,-5 -9,-8 -3,-3 -5,-4 -9,-4 z"
          id="path26"
          sodipodi:nodetypes="ccszccccczsc" />
       <use
@@ -448,7 +444,7 @@
          y="0"
          xlink:href="#path26"
          id="use26"
-         transform="matrix(1,0,0,-1,0,72)"
+         transform="matrix(1,0,0,-1,0,1404)"
          style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-dasharray:none;stroke-opacity:1" />
     </g>
   </g>
@@ -710,7 +706,7 @@
     </g>
   </g>
   <g
-     id="g28"
+     id="options"
      inkscape:label="Options"
      inkscape:groupmode="layer">
     <rect
@@ -719,18 +715,14 @@
        width="34"
        height="34"
        x="249"
-       y="731"
+       y="729"
        ry="5"
        inkscape:label="Options BG" />
-    <g
-       id="g46"
-       inkscape:label="Options Icon"
-       transform="translate(0,668)">
-      <path
-         id="path28"
-         style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
-         d="m 264,66 -0.88477,4.425781 a 10,10 0 0 0 -3.96484,2.289063 l -4.27539,-1.447266 -2,3.464844 3.39062,2.978516 A 10,10 0 0 0 256,80 a 10,10 0 0 0 0.26562,2.289062 l -3.39062,2.978516 2,3.464844 4.27539,-1.447266 a 10,10 0 0 0 3.96484,2.289063 L 264,94 h 4 l 0.88477,-4.425781 a 10,10 0 0 0 3.96484,-2.289063 l 4.27539,1.447266 2,-3.464844 -3.39062,-2.978516 A 10,10 0 0 0 276,80 10,10 0 0 0 275.73438,77.710938 l 3.39062,-2.978516 -2,-3.464844 -4.27539,1.447266 a 10,10 0 0 0 -3.96484,-2.289063 L 268,66 Z m 2,8 a 6,6 0 0 1 6,6 6,6 0 0 1 -6,6 6,6 0 0 1 -6,-6 6,6 0 0 1 6,-6 z" />
-    </g>
+    <path
+       id="path28"
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       d="m 264,732 -0.88477,4.42578 a 10,10 0 0 0 -3.96484,2.28906 l -4.27539,-1.44726 -2,3.46484 3.39062,2.97852 A 10,10 0 0 0 256,746 a 10,10 0 0 0 0.26562,2.28906 l -3.39062,2.97852 2,3.46484 4.27539,-1.44726 a 10,10 0 0 0 3.96484,2.28906 L 264,760 h 4 l 0.88477,-4.42578 a 10,10 0 0 0 3.96484,-2.28906 l 4.27539,1.44726 2,-3.46484 -3.39062,-2.97852 A 10,10 0 0 0 276,746 a 10,10 0 0 0 -0.26562,-2.28906 l 3.39062,-2.97852 -2,-3.46484 -4.27539,1.44726 a 10,10 0 0 0 -3.96484,-2.28906 L 268,732 Z m 2,8 a 6,6 0 0 1 6,6 6,6 0 0 1 -6,6 6,6 0 0 1 -6,-6 6,6 0 0 1 6,-6 z"
+       inkscape:label="Options Icon" />
   </g>
   <g
      inkscape:label="Guides"
@@ -796,7 +788,7 @@
        id="g42"
        inkscape:label="Cover"
        transform="matrix(0.90625,0,0,1,-1237.9375,0)"
-       mask="url(#mask8)">
+       mask="url(#mask1)">
       <rect
          style="fill:url(#linearGradient1467);fill-opacity:1;stroke-width:4;stroke-linecap:square;stroke-linejoin:round;paint-order:stroke fill markers"
          id="antifringe"
