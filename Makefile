@@ -532,6 +532,7 @@ IMAGES_SD=\
 	spinner-rpm.png \
 	spinner-spin.png \
 	spinner-warning.png \
+	star.png \
 	star2.png \
 	taiko-bar-left.png \
 	taiko-bar-right.png \
