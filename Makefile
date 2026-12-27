@@ -448,12 +448,16 @@ IMAGES_SD=\
 	menu-back.png \
 	menu-button-background.png \
 	mode-fruits.png \
+	mode-fruits-med.png \
 	mode-fruits-small.png \
 	mode-mania.png \
+	mode-mania-med.png \
 	mode-mania-small.png \
 	mode-osu.png \
+	mode-osu-med.png \
 	mode-osu-small.png \
 	mode-taiko.png \
+	mode-taiko-med.png \
 	mode-taiko-small.png \
 	pause-back.png \
 	pause-continue.png \
