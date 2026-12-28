@@ -231,7 +231,7 @@
         "UsesFixedAnchor": true,
         "Settings": {
           "attribute": 0,
-          "template": "{PP} / {MaxPP}",
+          "template": "{PP} / {MaxPP} pp",
           "font": 1,
           "text_weight": 400,
           "text_colour": "#222222"
