@@ -1,9 +1,9 @@
 irodori
 =======
-irodori is the codename for an unfinished skin for osu!(lazer) and
-osu!(stable), inspired by Taiko no Tatsujin Nijiiro ver. and Osu!
-Tatakae! Ouendan! The skin is designed for use with osu!(lazer),
-without compromising too much on aesthetics and usability in stable.
+irodori is a skin for osu!(lazer) and osu!(stable), inspired by Taiko
+no Tatsujin Nijiiro ver. and Osu! Tatakae! Ouendan! The skin is
+designed for use with osu!(lazer), without compromising too much on
+aesthetics and usability in osu!(stable).
 
 This repository contains sources for the generic variant of irodori,
 i.e. there is no anime characters or anything similar.
